@@ -1,16 +1,80 @@
-# React + Vite
+# 🍴 CraveCart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Find your next favorite bite.
 
-Currently, two official plugins are available:
+CraveCart is a responsive food-ordering app built with React. Browse a menu of popular dishes, search by name, filter by category, and manage items in a shopping cart.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Search the menu by dish name
+- Browse categories including breakfast, soups, pasta, main courses, pizza, and burgers
+- See dish photos, prices, and vegetarian or non-vegetarian labels
+- Add dishes to the cart, change quantities, and remove items
+- Review the subtotal, delivery fee, taxes, and total
+- Responsive layout for desktop and mobile screens
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+> **Note:** This is a front-end demo. Placing an order displays a confirmation message, but there is no payment processing, backend, or real order submission. Cart contents are kept in app state and reset when the page is refreshed.
 
-## Expanding the ESLint configuration
+## Built with
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- [React](https://react.dev/)
+- [Vite](https://vite.dev/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Redux Toolkit](https://redux-toolkit.js.org/) and React Redux
+- [React Icons](https://react-icons.github.io/react-icons/)
+- [React Toastify](https://fkhadra.github.io/react-toastify/)
+
+## Getting started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) and npm
+- Git
+
+### Run locally
+
+Clone the repository, then install dependencies and start the development server:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/cravecart-food-ordering-app.git
+cd cravecart-food-ordering-app
+npm ci
+npm run dev
+```
+
+Replace `YOUR-USERNAME` with your GitHub username. Vite will print the local URL in the terminal.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build in `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
+
+## Deploy to Netlify
+
+1. Push the project to a GitHub repository.
+2. In Netlify, choose **Add new project** and import the repository.
+3. Set the build command to `npm run build`.
+4. Set the publish directory to `dist`.
+5. Deploy the site. Netlify can build and deploy future updates when you push to your connected branch.
+
+## Project structure
+
+```text
+src/
+├── assets/       # Dish images
+├── components/   # Navigation and food cards
+├── context/      # Shared UI and menu state
+├── pages/        # Home page
+├── redux/        # Shopping-cart state
+├── App.jsx
+├── Category.jsx  # Menu categories
+└── food.js       # Sample dish data
+```
+
+---
+
+Made with 💚 for food lovers.
